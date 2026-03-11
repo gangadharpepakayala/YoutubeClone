@@ -1,0 +1,462 @@
+.videoViewPageContainer {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 30px;
+  padding: 30px 20px;
+  background-color: black;
+  min-height: 100%;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto;
+}
+
+.videoMainSection {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.videoPlayer {
+  width: 100%;
+  max-width: 100%;
+  height: 0;
+  padding-bottom: 56.25%;
+  position: relative;
+  background-color: #0f0f0f;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.videoPlayer iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.videoInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.videoTitle {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  margin: 0;
+  color: #fff;
+}
+
+.videoMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #272727;
+}
+
+.metaLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.viewCount {
+  font-weight: 500;
+  color: #fff;
+}
+
+.separator {
+  margin: 0 5px;
+}
+
+.uploadDate {
+  font-size: 14px;
+}
+
+.metaRight {
+  display: flex;
+  gap: 10px;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background-color: transparent;
+  border: 1px solid #404040;
+  color: #aaa;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.actionBtn:hover {
+  background-color: #272727;
+  color: #fff;
+  border-color: #606060;
+}
+
+.likeBtn {
+  flex: 1;
+  min-width: 70px;
+}
+
+.dislikeBtn {
+  min-width: 50px;
+}
+
+.shareBtn,
+.saveBtn {
+  min-width: 80px;
+}
+
+.moreBtn {
+  min-width: 50px;
+}
+
+.channelSection {
+  padding: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #272727;
+}
+
+.channelLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.channelImage {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #272727;
+}
+
+.channelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.channelName {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+  color: #fff;
+}
+
+.subscriberCount {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.subscribeBtn {
+  padding: 10px 24px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.subscribeBtn:hover {
+  background-color: #cc0000;
+}
+
+.descriptionSection {
+  padding: 15px 0;
+  border-bottom: 1px solid #272727;
+}
+
+.description {
+  font-size: 14px;
+  color: #aaa;
+  line-height: 1.6;
+  margin: 0 0 10px 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.showMoreBtn {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.showMoreBtn:hover {
+  color: #fff;
+}
+
+.commentsSection {
+  padding-top: 15px;
+}
+
+.commentsTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+}
+
+.commentInput {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.profileImage {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #272727;
+  flex-shrink: 0;
+}
+
+.commentBox {
+  flex: 1;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #424242;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  padding: 8px 0;
+  transition: border-color 0.2s;
+}
+
+.commentBox:focus {
+  border-bottom-color: #606060;
+}
+
+.commentBox::placeholder {
+  color: #666;
+}
+
+.commentItem {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #272727;
+}
+
+.commentContent {
+  flex: 1;
+}
+
+.commentHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.commenterName {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.commentTime {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.commentText {
+  font-size: 14px;
+  color: #aaa;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.commentActions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.commentActions button {
+  background: none;
+  border: none;
+  color: #aaa;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.commentActions button:hover {
+  background-color: #272727;
+}
+
+/* Related Videos Section */
+.relatedVideosSection {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.relatedTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+}
+
+.relatedVideosList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-right: 5px;
+}
+
+.relatedVideoItem {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  padding: 5px;
+}
+
+.relatedVideoItem:hover {
+  background-color: #272727;
+}
+
+.relatedVideoThumbnail {
+  position: relative;
+  flex-shrink: 0;
+  width: 168px;
+  aspect-ratio: 16 / 9;
+  background-color: #272727;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.relatedVideoThumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videoDuration {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 12px;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+.relatedVideoInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.relatedVideoTitle {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 0;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.relatedVideoChannel {
+  font-size: 12px;
+  color: #aaa;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.relatedVideoStats {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+.loadingContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: black;
+  color: white;
+  font-size: 18px;
+}
+
+/* Scrollbar styling */
+.relatedVideosList::-webkit-scrollbar {
+  width: 8px;
+}
+
+.relatedVideosList::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.relatedVideosList::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 4px;
+}
+
+.relatedVideosList::-webkit-scrollbar-thumb:hover {
+  background: #606060;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .videoViewPageContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .relatedVideosSection {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 30px;
+  }
+
+  .relatedVideosList {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    max-height: none;
+  }
+
+  .relatedVideoItem {
+    flex-direction: column;
+  }
+
+  .relatedVideoThumbnail {
+    width: 100%;
+  }
+}

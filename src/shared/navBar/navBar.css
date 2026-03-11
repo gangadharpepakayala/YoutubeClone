@@ -1,0 +1,118 @@
+.navBar {
+    height: 60px;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0f0f0f;
+    gap: 20px;
+    border-bottom: 1px solid #272727;
+    flex-shrink: 0;
+    z-index: 100;
+    position: relative;
+}
+
+.logo {
+    height: 28px;
+    width: 28px;
+    object-fit: contain;
+}
+
+.logoDiv{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    min-width: fit-content;
+}
+
+.logoTitle{
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.searchContainer {
+    flex: 1;
+    max-width: 600px;
+    display: flex;
+    gap: 0;
+}
+
+.searchInput {
+    flex: 1;
+    padding: 10px 15px;
+    background-color: #121212;
+    border: 1px solid #424242;
+    border-right: none;
+    border-radius: 20px 0 0 20px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.searchInput:focus {
+    border-color: #606060;
+}
+
+.searchInput::placeholder {
+    color: #aaa;
+}
+
+.searchBtn {
+    padding: 10px 20px;
+    background-color: #272727;
+    border: 1px solid #424242;
+    border-left: none;
+    border-radius: 0 20px 20px 0;
+    color: #aaa;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.searchBtn:hover {
+    background-color: #404040;
+    color: white;
+}
+
+.navRight {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.navIcon {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.navIcon:hover {
+    background-color: #272727;
+}
+
+.profileIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #212121;
+    border: 1px solid #404040;
+    color: #aaa;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.profileIcon:hover {
+    background-color: #272727;
+}
